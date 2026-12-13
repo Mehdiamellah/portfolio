@@ -322,6 +322,14 @@ export const SKILLS = {
       items: [
         {
           label: {
+            fr: 'Oracle Cloud Infrastructure Certified Foundations Associate — Oracle (déc. 2026, valide jusqu’à déc. 2028) : fondamentaux OCI, compute, réseau, stockage, IAM, bases de données, gouvernance et tarification',
+            en: 'Oracle Cloud Infrastructure Certified Foundations Associate — Oracle (Dec. 2026, valid until Dec. 2028): OCI fundamentals, compute, networking, storage, IAM, databases, governance and pricing',
+          },
+          level: 'confident' as const,
+          url: './certificates/oracle-oci-foundations-associate.pdf',
+        },
+        {
+          label: {
             fr: 'Cloud & Cybersécurité — YaneCode Academy (40h) : administration Linux/réseaux, détection d’attaques, Wazuh, ML, n8n, blockchain, déploiement sécurisé',
             en: 'Cloud & Cybersecurity — YaneCode Academy (40h): Linux/network administration, attack detection, Wazuh, ML, n8n workflows, blockchain, secure deployment',
           },
